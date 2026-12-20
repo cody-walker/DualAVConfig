@@ -1,16 +1,16 @@
 <h1>Endpoint Protection Configuration: Avast + Malwarebytes</h1>
 
 <h2>Description</h2>
-The project aims to configure two different antivirus programs to run side-by-side at different intervals without slowing down the machine. Avast will be the daily scanner and Malwarebytes will scan every 30 days. This allows the user to take advantage of Malwarebytes's virus scanner and Avast's malware and ransomware protection as well as a firewall. The project requires the user to configure the exclude list on each AV's settings to exclude the file and folder structure of the counter AV. It's important to note that if you want to schedule the 30-day scan in Malwarebytes, you must pay for the Premium subscription. However, we will just run it manually every 30 days using the free version of the software.
+This project configures two antivirus programs to run side by side at different intervals without slowing down the machine. Avast runs as the daily scanner and provides real-time protection, malware and ransomware protection, and a firewall. Malwarebytes runs an on-demand scan every 30 days, so only one real-time engine is active. This lets the user get Malwarebytes' scanning alongside Avast's everyday protection. To keep the two from interfering, each program's exclusion list is set to skip the other's files and folders. Scheduling the 30-day scan in Malwarebytes requires a paid Premium subscription, so this setup runs it manually every 30 days with the free version.
 <br />
 
 
-<h2>Languages and Utilities Used</h2>
+<h2>Tools Used</h2>
 
 - <b>Avast Antivirus</b> 
 - <b>Malwarebytes Antivirus</b>
 
-<h2>Tools Used</h2>
+<h2>Environments Used</h2>
 
 - <b>Windows 11</b> (22H2)
 
