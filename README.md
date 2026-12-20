@@ -7,12 +7,12 @@ This project configures two antivirus programs to run side by side at different 
 
 <h2>Tools Used</h2>
 
-- <b>Avast Antivirus</b> 
-- <b>Malwarebytes Antivirus</b>
+- Avast Antivirus
+- Malwarebytes Antivirus
 
 <h2>Environments Used</h2>
 
-- <b>Windows 11</b> (22H2)
+- Windows 11 (22H2)
 
 <h2>Program walk-through:</h2>
 
