@@ -10,7 +10,7 @@ The project aims to configure two different antivirus programs to run side-by-si
 - <b>Avast Antivirus</b> 
 - <b>Malwarebytes Antivirus</b>
 
-<h2>Environments Used </h2>
+<h2>Tools Used</h2>
 
 - <b>Windows 11</b> (22H2)
 
